@@ -1,0 +1,12 @@
+{% extends 'voting_app/base.html' %}
+
+{% block content %}
+<h2>Welcome to the Online Voting System</h2>
+<p>Secure | Fast | One Vote per User</p>
+
+{% if user.is_authenticated %}
+    <a href="{% url 'voting_app:vote' %}" class="btn">Cast Your Vote</a>
+{% else %}
+    <a href="{% url 'voting_app:login' %}" class="btn">Login to Vote</a>
+{% endif %}
+{% endblock %}

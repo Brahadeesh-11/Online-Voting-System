@@ -1,0 +1,21 @@
+{% extends 'voting_app/base.html' %}
+
+{% block content %}
+<h2>Election Results</h2>
+
+<table class="results-table">
+    <tr>
+        <th>Candidate</th>
+        <th>Party</th>
+        <th>Votes</th>
+    </tr>
+
+    {% for c in candidates %}
+    <tr>
+        <td>{{ c.name }}</td>
+        <td>{{ c.party }}</td>
+        <td>{{ c.votes }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,6 @@
+{% extends 'voting_app/base.html' %}
+
+{% block content %}
+<h2>Thank you for voting!</h2>
+<a href="{% url 'voting_app:results' %}" class="btn">View Results</a>
+{% endblock %}

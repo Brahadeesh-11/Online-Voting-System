@@ -1,0 +1,22 @@
+{% extends 'voting_app/base.html' %}
+
+{% block content %}
+<h2>Select Your Candidate</h2>
+
+<form method="post" id="voteForm">
+    {% csrf_token %}
+
+    {% for candidate in candidates %}
+        <div class="candidate-box">
+            <label>
+                <input type="radio" name="candidate" value="{{ candidate.id }}">
+                <strong>{{ candidate.name }}</strong><br>
+                <small>{{ candidate.party }}</small><br>
+                <p>{{ candidate.description }}</p>
+            </label>
+        </div>
+    {% endfor %}
+
+    <button type="submit" class="btn">Submit Vote</button>
+</form>
+{% endblock %}

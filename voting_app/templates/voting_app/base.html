@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="{% static 'voting_app/css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="{% url 'voting_app:index' %}" class="logo">Voting System</a>
+
+        <ul class="nav-links">
+            <li><a href="{% url 'voting_app:index' %}">Home</a></li>
+
+            {% if user.is_authenticated %}
+                <li><a href="{% url 'voting_app:vote' %}">Vote</a></li>
+                <li><a href="{% url 'voting_app:results' %}">Results</a></li>
+                <li><a href="{% url 'voting_app:logout' %}">Logout</a></li>
+            {% else %}
+                <li><a href="{% url 'voting_app:login' %}">Login</a></li>
+                <li><a href="{% url 'voting_app:register' %}">Register</a></li>
+            {% endif %}
+        </ul>
+    </div>
+</nav>
+
+<div class="content">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<script src="{% static 'voting_app/js/script.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{% extends 'voting_app/base.html' %}
+
+{% block content %}
+<h2>Error</h2>
+<p>{{ msg }}</p>
+
+<a href="{% url 'voting_app:index' %}" class="btn">Go Back</a>
+{% endblock %}

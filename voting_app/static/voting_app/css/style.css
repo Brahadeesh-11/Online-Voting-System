@@ -1,0 +1,168 @@
+/* ===========================
+   GLOBAL PAGE STYLING
+=========================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f6fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.10);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+h1, h2, h3 {
+    text-align: center;
+    color: #333;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+button, .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #3498db;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background: #2d83bd;
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+    background: #e84118;
+}
+
+.btn-danger:hover {
+    background: #c23616;
+}
+
+/* SUCCESS BUTTON */
+.btn-success {
+    background: #27ae60;
+}
+
+.btn-success:hover {
+    background: #1f8c4d;
+}
+
+/* ===========================
+   FORM
+=========================== */
+form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+form input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+    width: 100%;
+    padding: 15px;
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   TABLE STYLING
+=========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background: #3498db;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* ===========================
+   ALERT / STATUS BOXES
+=========================== */
+.alert {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.alert-success {
+    background: #d4efdf;
+    color: #1d8348;
+    border: 1px solid #27ae60;
+}
+
+.alert-error {
+    background: #f5b7b1;
+    color: #922b21;
+    border: 1px solid #e74c3c;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #777;
+}
